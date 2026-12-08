@@ -27,5 +27,6 @@ gui:
     defaultFgColor:
       - '#e8e8d3'
 git:
-  pagers:
-    - externalDiffCommand: difft --color=always
+  diffRenderers:
+    - command: difft --color=always
+      type: extDiff

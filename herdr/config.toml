@@ -1,5 +1,9 @@
 onboarding = false
 
+# Disable agent state-change notification sounds.
+[ui.sound]
+enabled = false
+
 # kanagawa-dragon palette (from kanagawa.nvim dragon theme)
 [theme]
 name = "kanagawa"
@@ -143,3 +147,9 @@ key = "prefix+ctrl+l"
 type = "shell"
 command = "\"$HERDR_BIN_PATH\" pane send-keys \"$HERDR_ACTIVE_PANE_ID\" ctrl+l"
 description = "send ctrl+l (clear screen) to pane"
+
+[[keys.command]]
+key = "cmd+k"
+type = "plugin_action"
+command = "herdr-navigator.open"
+description = "jump to anything"

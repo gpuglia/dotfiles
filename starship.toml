@@ -9,6 +9,7 @@ $ruby\
 $python\
 $git_branch\
 $git_status\
+$ghstack\
 $line_break\
 $character"""
 
@@ -41,6 +42,15 @@ format = 'on [$symbol$branch]($style) '
 [git_status]
 style = 'bold red'
 format = '([\[$all_status$ahead_behind\]]($style) )'
+
+[custom.ghstack]
+description = 'Show gh stack position when branch is part of a stack'
+command = 'gh stack view --short 2>/dev/null | tail -n +2 | wc -l | tr -d " "'
+when = 'git rev-parse --is-inside-work-tree >/dev/null 2>&1 && gh stack view --short >/dev/null 2>&1'
+symbol = '🥞 '
+style = 'bold yellow'
+format = '[$symbol($output)]($style) '
+shell = ['bash']
 
 [character]
 success_symbol = '[❯](bold green)'

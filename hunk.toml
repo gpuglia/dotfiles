@@ -1,9 +1,33 @@
-theme = "kanagawa-dragon"
-mode = "stack"
+theme = "kanagawa-dragon-pi"
+mode = "unified"
 line_numbers = true
-wrap_lines = false
+wrap_lines = true
 hunk_headers = true
 menu_bar = true
 agent_notes = true
 copy_decorations = false
 cursor_line = "row"
+
+[themes.kanagawa-dragon-pi]
+base = "kanagawa-dragon"
+background = "#181616"
+panel = "#1d1c19"
+panelAlt = "#282727"
+border = "#282727"
+accent = "#8ba4b0"
+accentMuted = "#393836"
+text = "#c5c9c5"
+muted = "#9e9b93"
+lineNumberFg = "#625e5a"
+badgeNeutral = "#9e9b93"
+selectedHunk = "#393836"
+addedSignColor = "#76946a"
+removedSignColor = "#c34043"
+noteBackground = "#1d1c19"
+noteBorder = "#8ba4b0"
+noteTitleBackground = "#1d1c19"
+noteTitleText = "#c5c9c5"
+fileNew = "#76946a"
+fileDeleted = "#c34043"
+fileRenamed = "#8ba4b0"
+fileModified = "#dca561"

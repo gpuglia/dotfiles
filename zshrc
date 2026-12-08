@@ -39,6 +39,9 @@ alias vi='nvim'
 alias vim='nvim'
 # alias lvi='NVIM_APPNAME=nvim-lazyvim nvim'
 
+# Hunk
+alias hd='hunk diff'
+
 # Alias Editing
 alias ze='vi ~/.zshrc' #zshrc edit
 alias zloc='vi ~/.zshrc.local' #zshrc local edit
