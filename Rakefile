@@ -28,6 +28,7 @@ XDG_DOTFILES = {
   "herdr/agent-jump.sh" => ".config/herdr/agent-jump.sh",
   "herdr/herdr-navigator.vim" => ".config/nvim/plugin/herdr-navigator.vim",
   "init.vim" => ".config/nvim/init.vim",
+  "claude/statusline-command.sh" => ".claude/statusline-command.sh",
 }
 
 desc %(Make symlinks of dotfiles)
